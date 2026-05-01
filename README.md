@@ -1,6 +1,3 @@
-Here’s a clean, professional **README.md** for your project based on the uploaded code :
-
----
 
 # 🚀 Llama 3.1 Humanization Engine
 
